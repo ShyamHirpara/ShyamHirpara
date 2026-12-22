@@ -166,7 +166,7 @@ A modern Learning Management System built with Django REST framework and React.
 
 ## ⚡ Recent GitHub Activity
 <!-- activity:START -->
-1. 🌟 Starred [Toby-Fish/CSAPP_Homework_and_Labs](https://github.com/Toby-Fish/CSAPP_Homework_and_Labs)
+1. No recent public activity.
 <!-- activity:END -->
 
 ---
