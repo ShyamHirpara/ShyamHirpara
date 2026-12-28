@@ -166,7 +166,7 @@ A modern Learning Management System built with Django REST framework and React.
 
 ## ⚡ Recent GitHub Activity
 <!-- activity:START -->
-1. No recent public activity.
+1. 🌟 Starred [mohammedabdulbari/CPP](https://github.com/mohammedabdulbari/CPP)
 <!-- activity:END -->
 
 ---
